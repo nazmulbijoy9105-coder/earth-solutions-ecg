@@ -22,7 +22,7 @@
     "node": "24.x"
   },
   "devDependencies": {
-    "node-pg-migrate": "^9.0.0",
+    "node-pg-migrate": "^9.0.1",
     "pg": "^8.23.1"
   }
 }
